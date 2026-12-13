@@ -1,0 +1,126 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001784 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250812.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250826.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250908.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250915.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250922.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250929.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251006.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251013.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251020.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251103.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250903.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251117.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250808.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251124.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251201.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251110.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250808.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250826.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250812.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250903.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20251027.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250922.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-3/sub-helloapril-3_ses-20250819.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250929.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251006.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251020.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251013.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251027.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251110.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250908.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251117.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250819.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251124.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251201.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250812.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250808.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250819.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20250915.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250903.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-7/sub-helloapril-7_ses-20251103.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250922.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250929.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251006.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250908.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20250826.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251103.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251027.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251124.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251013.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251020.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251201.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250808.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250813.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250827.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250909.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250916.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251110.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250930.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251007.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250923.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-helloapril-9/sub-helloapril-9_ses-20251117.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251014.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251021.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251113.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251106.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20250902.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251125.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250808.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250813.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251028.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-5/sub-iloveitaly-5_ses-20251202.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250909.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250916.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250902.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250923.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250820.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251014.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20250930.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251028.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251106.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251120.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251125.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251202.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251113.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251021.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001784/sub-iloveitaly-8/sub-iloveitaly-8_ses-20251007.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 87)
+Registered 87 of 87 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001784 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001784/001784/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001784/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
